@@ -18,4 +18,4 @@ The implementation of a mail service does not always require access to a server 
 4. created email template
 5. sent emails using typescript in react 
 
-
+![Data Flow for Message Service](https://docs.google.com/drawings/d/1GQqjXz1hYzk7sGZ2vWMTmzk217eKh7_8XGetfOdGhdc/edit)
