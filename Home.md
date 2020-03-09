@@ -2,7 +2,7 @@
 1. [What is mail-service?](#What-is-Mail-Service)
 2. [How it works](#How-it-works)
 
-![Mail Service Flow Chart](https://docs.google.com/drawings/d/1GQqjXz1hYzk7sGZ2vWMTmzk217eKh7_8XGetfOdGhdc/edit)
+
 
 
 # What is Mail Service
@@ -18,6 +18,8 @@ The implementation of a mail service does not always require access to a server 
 2. installed emailjs 
 3. connected SES to emailjs
 4. created email template
-5. sent emails using typescript in react 
+5. sends emails to user via SES 
+6. user receives an email with a link to a form to modify password
+7. updated password persists to DB
 
 
