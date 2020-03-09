@@ -2,6 +2,8 @@
 1. [What is mail-service?](#What-is-Mail-Service)
 2. [How it works](#How-it-works)
 
+!https://docs.google.com/drawings/d/1GQqjXz1hYzk7sGZ2vWMTmzk217eKh7_8XGetfOdGhdc/edit
+
 
 # What is Mail Service
 
