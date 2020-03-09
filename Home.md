@@ -3,7 +3,7 @@
 2. [How it works](#How-it-works)
 
 
-![Flow Chart for Mail Service](https://docs.google.com/drawings/d/1GQqjXz1hYzk7sGZ2vWMTmzk217eKh7_8XGetfOdGhdc/edit?usp=sharing)
+![Flow Chart](https://media.discordapp.net/attachments/686602349652738048/686602726720929840/unknown.png)
 
 # What is Mail Service
 
