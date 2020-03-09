@@ -3,6 +3,12 @@
 2. [How it works](#How-it-works)
 
 
+![Data Flow of Mail Service](https://docs.google.com/drawings/d/1GQqjXz1hYzk7sGZ2vWMTmzk217eKh7_8XGetfOdGhdc/edit)!
+
+
+[Data Flow of Mail Service](![Data Flow of Mail Service](https://docs.google.com/drawings/d/1GQqjXz1hYzk7sGZ2vWMTmzk217eKh7_8XGetfOdGhdc/edit)!  https://docs.google.com/drawings/d/1GQqjXz1hYzk7sGZ2vWMTmzk217eKh7_8XGetfOdGhdc/edit)
+
+
 # What is Mail Service
 
 The Revature rms mail service is the heartbeat of Revature communication. This service gathers trainers, associates, and building managers all together. Due to the complexity of the organization, communication must be streamlined and modularized such that our servers dont crash. 
@@ -18,6 +24,4 @@ The implementation of a mail service does not always require access to a server 
 4. created email template
 5. sent emails using typescript in react 
 
-![Data Flow of Mail Service](https://docs.google.com/drawings/d/1GQqjXz1hYzk7sGZ2vWMTmzk217eKh7_8XGetfOdGhdc/edit)!
 
-https://docs.google.com/drawings/d/1GQqjXz1hYzk7sGZ2vWMTmzk217eKh7_8XGetfOdGhdc/edit
