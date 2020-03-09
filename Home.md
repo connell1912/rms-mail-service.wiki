@@ -5,7 +5,7 @@
 
 # What is Mail Service
 
-The Revature rms mail service is the heartbeat of Revature communication. This service gathers trainers, associates, and building managers all together. Due to the complexity of the organization, communication must be streamlined and modularized such that our servers dont crash. 
+The Revature rms mail service is the heart of Revature communication. This service gathers trainers, associates, and building managers all together. Due to the complexity of the organization, communication must be streamlined and modularized such that our servers dont crash. 
 
 
 ![Flow Chart](https://media.discordapp.net/attachments/686602349652738048/686602726720929840/unknown.png)
