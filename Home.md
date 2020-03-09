@@ -1,4 +1,4 @@
-![Revature Logo](https://revature.com/wp-content/uploads/2017/12/revature-logo-600x219.png)
+[Revature Logo](https://revature.com/wp-content/uploads/2017/12/revature-logo-600x219.png)
 1. [What is mail-service?](#What-is-Mail-Service)
 2. [How it works](#How-it-works)
 
@@ -18,5 +18,6 @@ The implementation of a mail service does not always require access to a server 
 4. created email template
 5. sent emails using typescript in react 
 
+![Data Flow of Mail Service](https://docs.google.com/drawings/d/1GQqjXz1hYzk7sGZ2vWMTmzk217eKh7_8XGetfOdGhdc/edit)!
 
 https://docs.google.com/drawings/d/1GQqjXz1hYzk7sGZ2vWMTmzk217eKh7_8XGetfOdGhdc/edit
