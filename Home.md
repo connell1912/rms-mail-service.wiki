@@ -11,7 +11,7 @@ The Revature rms mail service is the heart of Revature communication. This servi
 
 
 
-![](https://images-ext-1.discordapp.net/external/OcqvQKse6DziLEQkECtTzzkRb9CykBle-T7Pdy_S-RI/https/lh3.googleusercontent.com/SSvvMAsPypZZqwHXASft8bQrlVsL-NKQPFX0oFQ76EwhnDrhmODpotXptTgr_tM5uWN9mo_dWA%3Dw1200-h630-p)
+![](https://media.discordapp.net/attachments/686602349652738048/687355048719810650/unknown.png?width=1572&height=1189)
 
 
 
