@@ -8,8 +8,7 @@
 The Revature rms mail service is the heart of Revature communication. This service gathers trainers, associates, and building managers all together. Due to the complexity of the organization, communication must be streamlined and modularized such that our servers dont crash. 
 
 
-![](https://docs.google.com/drawings/d/1GQqjXz1hYzk7sGZ2vWMTmzk217eKh7_8XGetfOdGhdc/edit?usp=sharing)
-
+![](https://images-ext-1.discordapp.net/external/OcqvQKse6DziLEQkECtTzzkRb9CykBle-T7Pdy_S-RI/https/lh3.googleusercontent.com/SSvvMAsPypZZqwHXASft8bQrlVsL-NKQPFX0oFQ76EwhnDrhmODpotXptTgr_tM5uWN9mo_dWA%3Dw1200-h630-p?width=240&height=126)
 
 # How it works
 
